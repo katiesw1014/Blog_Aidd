@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects · Katherine Sweet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden>KS</div>
+        <div>
+          <div class="site-title">Katherine Sweet</div>
+          <small class="text-muted">Master's Student · Future Technology Consultant</small>
+        </div>
+      </div>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-nav">☰ <span class="visually-hidden">Toggle navigation</span></button>
+
+      <nav class="nav" id="main-nav" data-nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Projects</h1>
+      <p class="text-muted">A selection of academic and personal projects. </p>
+
+      <div class="grid projects-grid">
+        <article class="project-card card">
+          <img src="images/careflowpic.png" alt="Project 1 screenshot" />
+          <h3>CareFlow Healthcare Management System</h3>
+        
+          <p>Conducted research through personal interviews to create a prototype of am AI powered nursing home care system.</p>
+          <div class="tags">
+            <span class="tag">Design Thinking</span>
+            <span class="tag">Product Management</span>
+            <span class="tag">Research</span>
+          </div>
+          <div style="margin-top:8px">
+            <a class="btn btn-primary" href="https://careflowhealthcaremanagement.vercel.app/" aria-label="Live demo for project one">CareFlow Prototye</a>
+          
+          </div>
+        </article>
+
+        <article class="project-card card">
+          <img src="images/gptpic.png" alt="Project 2 screenshot" />
+          <h3>LLM Smartphone Advisor</h3>
+         
+          <p>Created a LLM advisor to assist customers through the process of researching Samsung smartphones.</p>
+          <div class="tags">
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Rule-Based Systems</span>
+            <span class="tag">Large Language Model</span>
+          </div>
+          <div style="margin-top:8px">
+            <a class="btn btn-primary" href="https://chatgpt.com/g/g-68d69b6ff0ac819196a5fde64fd1a1ea-smartphone-advisor-gpt">Chatbot Link</a>
+          
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div>© <span id="year-projects"></span> Katherine Sweet · Indiana University · Technology Consultant</div>
+        <div class="social">
+        
+          <a href="www.linkedin.com/in/katherine-sweet-iu2025">LinkedIn</a>
+       
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="scripts.js"></script>
+  <script>document.getElementById('year-projects').textContent = new Date().getFullYear();</script>
+</body>
+</html>

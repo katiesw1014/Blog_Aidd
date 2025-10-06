@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About · Katherine Sweet</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="images/Headshot 2.jpg" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden>KS</div>
+        <div>
+          <div class="site-title">Katherine Sweet</div>
+          <small class="text-muted">Master's Student · Future Technology Consultant</small>
+        </div>
+      </div>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-nav">☰ <span class="visually-hidden">Toggle navigation</span></button>
+
+      <nav class="nav" id="main-nav" data-nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <h1>About Me</h1>
+        
+          <p> I am recent graduate of Indiana University’s Kelley School of Business, with a BS in Information Systems and International Business. Currently, I am a master's student at Kelley's MSIS program. Passionate about leadership, teamwork, and problem-solving, I thrive in collaborative environments where I can drive meaningful impact.</br>
+          <br>Throughout my academic and professional journey, I have actively sought opportunities to lead and grow. From captaining my high school volleyball team to taking on leadership roles in Greek life and the Hutton Honors Council Association, I have developed a strong foundation in strategic thinking, communication, and teamwork.</br>
+          <br>At Kelley, I have further refined my technical and analytical skills through coursework, case competitions, and internships. These opportunities reinforce my passion for solving complex business challenges at the intersection of technology and strategy.</br>
+          <br>Looking ahead, I am excited to pursue my Master’s in Information Systems (MSIS) at IU Bloomington. My goal is to leverage my expertise in business technology, data analysis, and consulting to drive innovation and efficiency in organizations.</br>
+          <br>I am always eager to connect, learn, and collaborate with like-minded professionals who are passionate about technology, business strategy, and leadership.</p>
+        </div>
+        <aside class="card" aria-label="Headshot">
+          <img src="images/graduationday.jpg" alt="Graduation placeholder for Katherine Sweet" />
+          <p class="meta">Indiana University</p>
+      
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills & Interests</h2>
+      <ul class="grid cards">
+        <li class="card">Consulting</li>
+        <li class="card">Information Technology Strategy</li>
+        <li class="card">AI Driven Development</li>
+        <li class="card">Enterprise Platforms</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div>© <span id="year-about"></span> Katherine Sweet · Indiana University · Technology Consultant</div>
+        <div class="social">
+    
+          
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="scripts.js"></script>
+  <script>document.getElementById('year-about').textContent = new Date().getFullYear();</script>
+</body>
+</html>

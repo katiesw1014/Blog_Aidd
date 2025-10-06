@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thank You · Katherine Sweet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden>KS</div>
+        <div>
+          <div class="site-title">Katherine Sweet</div>
+          <small class="text-muted">Master's Student · Future Technology Consultant</small>
+        </div>
+      </div>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-nav">☰ <span class="visually-hidden">Toggle navigation</span></button>
+
+      <nav class="nav" id="main-nav" data-nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Thank you!</h1>
+      <p>Your message has been received. I'll reply within a few business days.</p>
+      <p><a class="btn btn-secondary" href="index.html">Back to Home</a></p>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div>© <span id="year-thanks"></span> Katherine Sweet · Indiana University · Technology Consultant</div>
+        <div class="social">
+        
+          <a href="https://www.linkedin.com/in/katherine-sweet-iu2025/">LinkedIn</a>
+    
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="scripts.js"></script>
+  <script>document.getElementById('year-thanks').textContent = new Date().getFullYear();</script>
+</body>
+</html>

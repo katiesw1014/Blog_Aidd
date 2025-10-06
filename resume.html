@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume · Katherine Sweet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden>KS</div>
+        <div>
+          <div class="site-title">Katherine Sweet</div>
+          <small class="text-muted">Master's Student · Future Technology Consultant</small>
+        </div>
+      </div>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-nav">☰ <span class="visually-hidden">Toggle navigation</span></button>
+
+      <nav class="nav" id="main-nav" data-nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:0;">
+    <section style="height:calc(100vh - 84px); display:flex; flex-direction:column;">
+      <div style="display:flex; justify-content:flex-end; padding:0.75rem 1rem; background:transparent;">
+        <a class="btn btn-white" href="Sweet_Katherine_Resume.pdf" download aria-label="Download Katherine Sweet resume">Download Resume (PDF)</a>
+      </div>
+      <div style="flex:1;">
+        <object data="Sweet_Katherine_Resume.pdf" type="application/pdf" width="100%" height="100%">
+          <p style="padding:1rem">It appears your browser cannot display PDFs. <a href="Sweet_Katherine_Resume.pdf">Download the resume</a> to view it.</p>
+        </object>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div>© <span id="year-resume"></span> Katherine Sweet · Indiana University · Technology Consultant</div>
+        <div class="social">
+        
+          <a href="www.linkedin.com/in/katherine-sweet-iu2025">LinkedIn</a>
+        
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="scripts.js"></script>
+  <script>document.getElementById('year-resume').textContent = new Date().getFullYear();</script>
+</body>
+</html>

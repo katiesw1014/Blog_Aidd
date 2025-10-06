@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Katherine Sweet · Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="images/project1-placeholder.jpg" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden>KS</div>
+        <div>
+          <div class="site-title">Katherine Sweet</div>
+          <small class="text-muted">Master's Student · Future Technology Consultant</small>
+        </div>
+      </div>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="main-nav">☰ <span class="visually-hidden">Toggle navigation</span></button>
+
+      <nav class="nav" id="main-nav" data-nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero hero--bg" aria-label="Indiana University campus background" style="background-image: url('images/Sample_gates.jpeg')">
+      <div class="hero-inner">
+        <div>
+          <h1>Katherine (Katie) Sweet</h1>
+          <p class="lead">Master's Student · Future Technology Consultant</p>
+          <p>Hello, I'm Katie! I am currently a Master's student at Indiana Univeristy studying Information Systems. I am looking forward to my future as a SAP - technology consultant in Chicago!</p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="projects.html">View Projects</a>
+            <a class="btn btn-white" href="contact.html">Contact Me</a>
+          </div>
+        </div>
+        <aside class="card" aria-label="Intro card">
+          <img src="images/Headshot 2.jpg" alt="Headshot placeholder for Katherine Sweet" />
+         
+        
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Highlights</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Indiana University - Kelley School of Business Alumni</h3>
+          <p class="meta">Graduated: May 2025</p>
+          <p> Graduated with High Distinction with a Bachelor of Science in Business; Major: Information Systems; Co-Major: International Business. </p>
+        </article>
+        <article class="card">
+          <h3>Ernst & Young SAP Technology Consultant</h3>
+          <p class="meta">Interned in 2025 · Starting Full-Time: Fall 2026</p>
+          <p>Focused on leading client implementations of SAP services into their business operations. </p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div>© <span id="year"></span> Katherine Sweet · Indiana University · Technology Consultant</div>
+        <div class="social">
+        
+         
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="scripts.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
